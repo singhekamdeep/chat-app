@@ -14,7 +14,7 @@ A full-stack, real-time chat application built with the **MERN** stack (MongoDB,
 
 # Tech Stack
 
-# Frontend
+## Frontend
 
 - **Framework**: React 19 (via Vite)
 - **Routing**: React Router 7
@@ -24,7 +24,7 @@ A full-stack, real-time chat application built with the **MERN** stack (MongoDB,
 - **HTTP Client**: Axios
 - **Real-Time**: Socket.io-client
 
-# Backend
+## Backend
 
 - **Runtime**: Node.js
 - **Framework**: Express.js
